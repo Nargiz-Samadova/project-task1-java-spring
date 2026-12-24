@@ -1,4 +1,4 @@
-# First Spring Boot Web App (Exercise 16 — Task 1)
+# First Spring Boot Web App (Task 1)
 
 Laboratory project for **Vistula University** (Akademia Finansów i Biznesu Vistula) covering the fundamentals of building a Spring Boot web application with MVC and Thymeleaf.
 
